@@ -6,10 +6,10 @@ import { navLinks } from "../../data/navLinks";
 function Header() {
     return (
         <header className="h-18 w-full border-b border-black/5 sticky top-0 z-50">
-            <Container styles="h-full">
-                <nav className="h-full flex items-center justify-between">
-                   <Logo /> 
+            <Container styles="h-full flex items-center justify-between">
+                <Logo /> 
 
+                <nav>
                     <ul className="flex items-center gap-8">
                         {
                             navLinks.map(link => (
