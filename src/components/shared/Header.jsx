@@ -5,7 +5,7 @@ import { navLinks } from "../../data/navLinks";
 
 function Header() {
     return (
-        <header className="h-18 w-full border-b border-black/5 sticky top-0 z-50">
+        <header className="h-18 w-full border-b border-black/5 sticky top-0 z-50 bg-white-shade">
             <Container styles="h-full flex items-center justify-between">
                 <Logo /> 
 
