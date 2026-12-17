@@ -5,7 +5,7 @@ import { NavLink } from "react-router";
 function MobileDropdown({onHideDropdown, isMenuOpen}) {
     return (
         <nav 
-            className={`w-3/5 max-w-70 bg-white border-l border-black/10 fixed top-0 transition-all duration-300 ease-in-out ${isMenuOpen ? "right-0" : "-right-80"} z-70 py-10 px-6 h-screen flex justify-center items-center lg:hidden shadow-2xl`}
+            className={`w-3/5 max-w-70 bg-white border-l border-black/10 fixed top-0 transition-all duration-300 ease-in-out ${isMenuOpen ? "right-0 pointer-events-auto" : "-right-80 pointer-events-none"} z-70 py-10 px-6 h-screen flex justify-center items-center lg:hidden shadow-2xl`}
         >
             <button 
                 aria-label="Close Navigation"
