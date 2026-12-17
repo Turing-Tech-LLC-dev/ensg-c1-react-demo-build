@@ -13,10 +13,7 @@ function AppLayout() {
     return (
         <>
             <Header onDisplayDropdown={displayDropdown} />
-            {
-                isDropdownOpen &&
-                <MobileDropdown onHideDropdown={hideDropdown} isMenuOpen={isDropdownOpen} />
-            }
+            <MobileDropdown onHideDropdown={hideDropdown} isMenuOpen={isDropdownOpen} />
             <main>
                 <Outlet />
             </main>
