@@ -1,6 +1,6 @@
 function Footer() {
     return (
-        <footer>
+        <footer className="border">
             Footer
         </footer>
     )
